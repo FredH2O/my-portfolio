@@ -1,5 +1,29 @@
 [
   {
+    "title": "Zoo — React + TypeScript Single Page Application",
+    "description": "Modern responsive zoo website built with React, TypeScript and Vite, featuring interactive animal galleries, image lightboxes, animations, responsive navigation, and reusable components.",
+    "details": "Zoo is a responsive single page application built with React, TypeScript and Vite. The project was designed as a complete frontend experience for a modern zoo, with a focus on clean component architecture, responsive layouts, and interactive UI.\n\nThe application includes dedicated sections for animals, tickets, and information about the zoo, with React Router handling navigation between pages. Interactive elements include Swiper carousels, animated content using AOS, responsive navigation, and a masonry-style photo gallery with a lightbox for viewing animal photography.\n\nThe project uses reusable React components, TypeScript types, CSS for responsive styling, and imported local assets to create a consistent visual identity. It also includes responsive behaviour across desktop, tablet, and mobile layouts, with animations used to enhance the browsing experience without overwhelming the content.\n\nBuilt with Vite and maintained with Git/GitHub, this project strengthened my experience with React component design, TypeScript, routing, third-party libraries, responsive CSS, animation, image galleries, and building a complete frontend application from scratch.",
+    "url": "https://zoo-five-ecru.vercel.app/",
+    "image": "/projectsImages/zoo.png",
+    "repository": "https://github.com/FredH2O/zoo",
+    "keywords": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "CSS",
+      "React Router",
+      "Swiper",
+      "AOS",
+      "Responsive Design",
+      "Component Architecture",
+      "Image Gallery",
+      "Lightbox",
+      "Git/GitHub",
+      "Frontend Development",
+      "Single Page Application"
+    ]
+  },
+  {
     "title": "DriveFlow — Headless WordPress + React Garage Management Platform",
     "description": "Full-stack web application for a Japanese-owned garage in Dublin, combining a custom WordPress backend with a modern React frontend. Built as a hands-on learning project to master WordPress development, ACF, REST API integration, and production React patterns.",
     "details": "DriveFlow is a bilingual (English/Japanese) garage website and booking platform built as a real-world learning project combining headless WordPress and React. The backend runs on WordPress with custom plugin architecture (driveflow-core), ACF for custom post types (Services, Bookings), and a RESTful API exposing data to the frontend.\n\nThe frontend is a React + Vite application styled with Tailwind CSS v4, featuring a minimal Japanese aesthetic with purple accent branding. The stack includes advanced topics like Application Passwords authentication, server-side Authorization header handling, custom post type registration, and API integration patterns. The project incorporates bilingual content management, dynamic service listings with custom field data, and booking functionality.\n\nBuilt on LocalWP for local development with a carefully structured Git workflow tracking only wp-content, this project deepened my understanding of WordPress plugin architecture, REST API security, authentication flows, React component design, and full-stack debugging across server and client layers.",

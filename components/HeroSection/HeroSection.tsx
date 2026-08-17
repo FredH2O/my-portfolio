@@ -34,18 +34,18 @@ const HeroSection = () => {
                   alt="Avatar"
                   width={150}
                   height={150}
+                  className="w-32 md:w-36"
                 />
-                <div className="flex flex-col text-center justify-center items-center px-5 gap-2">
-                  <h2 className="text-4xl font-bold lg:text-5xl">
-                    Building the web,{" "}
+                <div className="flex flex-col text-center justify-center items-center px-1 gap-2">
+                  <h2 className="text-3xl md:text-4xl font-bold lg:text-5xl">
+                    10 years in logistics. <br className="xl:hidden block" />
                     <span className="italic text-sky-500">
-                      one project at a time
+                      Now I build websites.
                     </span>
-                    .
                   </h2>
-                  <p className="text-lg font-semibold text-gray-300">
-                    Web developer passionate about creating fast, responsive,
-                    and user-friendly websites.
+                  <p className="text-lg text-gray-300">
+                    Self-taught developer building fast, responsive sites with
+                    React and WordPress.
                   </p>
                 </div>
               </div>
