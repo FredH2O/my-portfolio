@@ -40,7 +40,7 @@ const HeroSection = () => {
                   <h2 className="text-3xl md:text-4xl font-bold lg:text-5xl">
                     10 years in logistics. <br className="xl:hidden block" />
                     <span className="italic text-sky-500">
-                      Now I build websites.
+                      Now building for the web.
                     </span>
                   </h2>
                   <p className="text-lg text-gray-300">
@@ -52,7 +52,7 @@ const HeroSection = () => {
               <div className="flex justify-center items-center w-full">
                 <Link
                   href={"/contact"}
-                  className="px-10 py-3 mt-3 text-xl duration-500 ease-in-out border rounded-md cursor-pointer hover:translate-x-2 hover:pr-25 text-slate-800 hover:text-slate-900 bg-sky-500 hover:bg-sky-400"
+                  className="px-10 py-3 mt-3 text-xl duration-500 ease-in-out border rounded-md cursor-pointer hover:translate-x-1 hover:pr-15 text-slate-800 hover:text-slate-900 bg-sky-500 hover:bg-sky-400"
                 >
                   Let&apos;s Connect
                 </Link>
