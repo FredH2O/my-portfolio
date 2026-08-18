@@ -37,10 +37,12 @@ const HeroSection = () => {
                   className="w-32 md:w-36"
                 />
                 <div className="flex flex-col text-center justify-center items-center px-1 gap-2">
-                  <h2 className="text-3xl md:text-4xl font-bold lg:text-5xl">
-                    10 years in logistics. <br className="xl:hidden block" />
+                  <h2 className="text-3xl font-bold md:text-4xl lg:text-5xl">
+                    Frontend & Web Developer
+                    <br className="xl:hidden block" />
                     <span className="italic text-sky-500">
-                      Now building for the web.
+                      {" "}
+                      building for the web.
                     </span>
                   </h2>
                   <p className="text-lg text-gray-300">

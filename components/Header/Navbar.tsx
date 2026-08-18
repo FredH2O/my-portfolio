@@ -64,9 +64,9 @@ const NavigationBar = () => {
           <span className="h-4 w-px bg-white/10" />
 
           {/* Availability */}
-          <div className="flex items-center gap-2 text-xs text-zinc-400">
+          <div className="flex items-center gap-2 text-xs text-zinc-400 animate-bounce">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            <span>Open to opportunities</span>
+            <span>Open for work</span>
           </div>
         </div>
 
@@ -99,7 +99,7 @@ const NavigationBar = () => {
 
           <li className="mt-2 flex items-center gap-2 text-xs text-zinc-400">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            <span>Open to opportunities</span>
+            <span>Open for work</span>
           </li>
         </ul>
       </div>
