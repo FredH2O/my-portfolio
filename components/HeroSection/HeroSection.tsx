@@ -3,6 +3,8 @@ import dynamic from "next/dynamic";
 import FadeInSection from "../animations/FadeInSection";
 import Link from "next/link";
 import Image from "next/image";
+import { useRef, useEffect } from "react";
+import { gsap } from "gsap";
 
 const Threads = dynamic(() => import("./Threads"), {
   loading: () => <div className="absolute w-full h-full bg-black opacity-25" />,
@@ -10,6 +12,23 @@ const Threads = dynamic(() => import("./Threads"), {
 });
 
 const HeroSection = () => {
+  const headingRef = useRef<HTMLHeadingElement>(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.from(headingRef.current, {
+        y: 80,
+        opacity: 0,
+        scale: 0.9,
+        filter: "blur(10px)",
+        duration: 1.4,
+        ease: "power3.out",
+      });
+    }, headingRef);
+
+    return () => ctx.revert();
+  }, []);
+
   return (
     <FadeInSection>
       <div className="relative">
@@ -37,7 +56,10 @@ const HeroSection = () => {
                   className="w-32 md:w-36"
                 />
                 <div className="flex flex-col text-center justify-center items-center px-1 gap-2">
-                  <h2 className="text-3xl font-bold md:text-4xl lg:text-5xl">
+                  <h2
+                    ref={headingRef}
+                    className="text-3xl font-bold md:text-4xl lg:text-5xl"
+                  >
                     Frontend & Web Developer
                     <br className="xl:hidden block" />
                     <span className="italic text-sky-500">
