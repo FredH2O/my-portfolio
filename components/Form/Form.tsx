@@ -19,7 +19,7 @@ const Form = () => {
   const [status, setStatus] = useState<StatusType>(null);
 
   const handleChange = (
-    e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setSubmitForm((previous) => ({
@@ -49,35 +49,88 @@ const Form = () => {
   return (
     <div className="relative">
       {status === "success" && (
-        <div className="fixed inset-0 flex items-center justify-center p-1 bg-slate-800/95">
-          <div className="flex flex-col max-w-md p-3 space-y-3 text-black bg-white rounded">
-            <h2 className="text-3xl font-bold">Message Sent Successfully</h2>
-            <p className="text-lg text-slate-700">
-              Thank you for reaching out! I will check your message as soon as
-              possible and respond at the earliest convenience.
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+        >
+          <div className="w-full max-w-md rounded-xl border border-slate-700 bg-slate-900 p-6 text-white shadow-2xl">
+            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-sky-500/10">
+              <svg
+                className="h-6 w-6 text-sky-400"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M5 13l4 4L19 7"
+                />
+              </svg>
+            </div>
+
+            <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+              Message sent successfully
+            </h2>
+
+            <p className="mt-3 text-sm leading-6 text-slate-400 sm:text-base">
+              Thanks for reaching out! I&apos;ll check your message and get back
+              to you as soon as possible.
             </p>
 
-            <button
-              onClick={() => setStatus(null)}
-              className="self-end px-4 py-1 text-white bg-red-500 border-black rounded cursor-pointer hover:bg-red-600"
-            >
-              Close
-            </button>
+            <div className="mt-6 flex justify-end">
+              <button
+                onClick={() => setStatus(null)}
+                className="rounded-lg bg-sky-500 px-5 py-2 text-sm font-medium text-white transition hover:bg-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-900"
+              >
+                Close
+              </button>
+            </div>
           </div>
         </div>
       )}
 
       {status === "error" && (
-        <div className="fixed inset-0 flex items-center justify-center p-1 bg-slate-800/95">
-          <div className="flex flex-col max-w-md p-3 space-y-3 text-black bg-white rounded">
-            <h2 className="text-3xl font-bold">Oops! Something went wrong.</h2>
-            <p className="text-lg text-slate-700">Please try again later.</p>
-            <button
-              onClick={() => setStatus(null)}
-              className="self-end px-4 py-1 text-white bg-red-500 border rounded cursor-pointer hover:bg-red-600"
-            >
-              Close
-            </button>
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+        >
+          <div className="w-full max-w-md rounded-xl border border-slate-700 bg-slate-900 p-6 text-white shadow-2xl">
+            <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-red-500/10">
+              <svg
+                className="h-6 w-6 text-red-400"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                strokeWidth={2}
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M6 18L18 6M6 6l12 12"
+                />
+              </svg>
+            </div>
+
+            <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+              Something went wrong
+            </h2>
+
+            <p className="mt-3 text-sm leading-6 text-slate-400 sm:text-base">
+              Your message couldn&apos;t be sent. Please try again later.
+            </p>
+
+            <div className="mt-6 flex justify-end">
+              <button
+                onClick={() => setStatus(null)}
+                className="rounded-lg bg-slate-700 px-5 py-2 text-sm font-medium text-white transition hover:bg-slate-600 focus:outline-none focus:ring-2 focus:ring-slate-500 focus:ring-offset-2 focus:ring-offset-slate-900"
+              >
+                Close
+              </button>
+            </div>
           </div>
         </div>
       )}
