@@ -1,5 +1,34 @@
 [
   {
+    "title": "RequestLab — React + TypeScript API Testing Tool",
+    "description": "Lightweight API testing tool built with React, TypeScript, Axios and Tailwind CSS, allowing users to send GET, POST, PUT and DELETE requests and inspect API responses.",
+    "details": "RequestLab is a lightweight API testing tool built with React, TypeScript, Axios and Tailwind CSS. The project was created to practise working with REST APIs and build a practical developer-focused application from scratch.\n\nThe application supports GET, POST, PUT and DELETE requests, with support for custom JSON request headers and request bodies. API responses are displayed as formatted JSON alongside the HTTP status code and response time.\n\nRequestLab includes loading states, error handling, JSON validation, method-specific styling, and a responsive interface. React state is used to manage the request method, endpoint, headers, body, response data, status, loading state, errors, and response timing.\n\nThe project strengthened my understanding of HTTP methods, Axios, JSON parsing, TypeScript types, React state management, conditional rendering, error handling, reusable components, and responsive UI development with Tailwind CSS.\n\nBuilt with Vite and maintained with Git/GitHub.",
+    "url": "https://requestlab-pi.vercel.app/",
+    "image": "/projectsImages/requestlab.png",
+    "repository": "https://github.com/FredH2O/requestlab",
+    "keywords": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Axios",
+      "Tailwind CSS",
+      "REST API",
+      "HTTP Methods",
+      "GET",
+      "POST",
+      "PUT",
+      "DELETE",
+      "JSON",
+      "API Testing",
+      "Error Handling",
+      "State Management",
+      "Responsive Design",
+      "Component Architecture",
+      "Git/GitHub",
+      "Frontend Development"
+    ]
+  },
+  {
     "title": "Zoo — React + TypeScript Single Page Application",
     "description": "Modern responsive zoo website built with React, TypeScript and Vite, featuring interactive animal galleries, image lightboxes, animations, responsive navigation, and reusable components.",
     "details": "Zoo is a responsive single page application built with React, TypeScript and Vite. The project was designed as a complete frontend experience for a modern zoo, with a focus on clean component architecture, responsive layouts, and interactive UI.\n\nThe application includes dedicated sections for animals, tickets, and information about the zoo, with React Router handling navigation between pages. Interactive elements include Swiper carousels, animated content using AOS, responsive navigation, and a masonry-style photo gallery with a lightbox for viewing animal photography.\n\nThe project uses reusable React components, TypeScript types, CSS for responsive styling, and imported local assets to create a consistent visual identity. It also includes responsive behaviour across desktop, tablet, and mobile layouts, with animations used to enhance the browsing experience without overwhelming the content.\n\nBuilt with Vite and maintained with Git/GitHub, this project strengthened my experience with React component design, TypeScript, routing, third-party libraries, responsive CSS, animation, image galleries, and building a complete frontend application from scratch.",
