@@ -20,6 +20,24 @@ const Navigation = [
   },
 ] as const;
 
+type NavigationItem = (typeof Navigation)[number];
+
+const NavigationLink = ({
+  item,
+  className,
+  onClick,
+}: {
+  item: NavigationItem;
+  className?: string;
+  onClick?: () => void;
+}) => {
+  return (
+    <Link href={item.link} onClick={onClick} className={className}>
+      {item.name}
+    </Link>
+  );
+};
+
 const NavigationBar = () => {
   const [isMenu, setIsMenu] = useState(false);
 
@@ -49,14 +67,12 @@ const NavigationBar = () => {
         {/* Desktop Navigation */}
         <div className="hidden items-center gap-8 md:flex">
           <ul className="flex items-center gap-7">
-            {Navigation.map(({ name, link }) => (
-              <li key={name}>
-                <Link
-                  href={link}
+            {Navigation.map((item) => (
+              <li key={item.name}>
+                <NavigationLink
+                  item={item}
                   className="text-sm text-zinc-300 transition-colors duration-200 hover:text-white"
-                >
-                  {name}
-                </Link>
+                />
               </li>
             ))}
           </ul>
@@ -85,15 +101,13 @@ const NavigationBar = () => {
         }`}
       >
         <ul className="flex flex-col items-center gap-6 py-8">
-          {Navigation.map(({ name, link }) => (
-            <li key={name}>
-              <Link
-                href={link}
+          {Navigation.map((item) => (
+            <li key={item.name}>
+              <NavigationLink
+                item={item}
                 onClick={closeMenu}
                 className="text-base text-zinc-300 transition-colors duration-200 hover:text-white"
-              >
-                {name}
-              </Link>
+              />
             </li>
           ))}
 
