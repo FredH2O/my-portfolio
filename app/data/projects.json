@@ -115,21 +115,19 @@
     ]
   },
   {
-    "title": "Greenhouse Culture (Volunteer Developer)",
-    "description": "Volunteer Web Developer working with WordPress, PHP, theme editing, and website improvements alongside an experienced engineering team.",
-    "details": "Since August 2026, I've been volunteering as a Web Developer for Greenhouse Culture, working alongside a Principal Web Engineer to maintain and improve their WordPress website.\n\nMy work includes editing WordPress themes using PHP, improving pages, developing the events section, uploading older content, testing plugins, and helping maintain responsive design across devices. I also contribute through GitHub workflows and use Docker for local development.\n\nThis experience has helped me build confidence working with real-world WordPress development, existing codebases, version control, and collaborative workflows.",
+    "title": "Greenhouse Culture (Volunteer Web Developer)",
+    "description": "Volunteer web developer helping with WordPress layout improvements, especially the events page, while receiving feedback from the site owner and a senior developer.",
+    "details": "I volunteered with Greenhouse Culture to help improve their WordPress website layout, with a particular focus on the events page.\n\nI received regular feedback from the website owner and a senior developer on what needed to be changed, which helped me understand how design decisions are reviewed and refined in a real project. The senior developer also helped me get set up with Docker for local development, although my experience there was very basic and mainly involved starting and stopping the container.\n\nThis experience helped me build confidence working on an existing website, responding to feedback, improving page layout and collaborating with more experienced people.",
     "url": "https://greenhouseculture.ie/",
     "image": "/projectsImages/greenhouseculture.png",
     "keywords": [
       "WordPress",
-      "PHP",
-      "Theme Editing",
-      "GitHub",
-      "Docker",
+      "Layout Design",
+      "Events Page",
       "Responsive Design",
-      "Plugins",
-      "Frontend Development",
-      "Collaboration"
+      "Collaboration",
+      "Feedback",
+      "Frontend Development"
     ]
   },
   {
@@ -150,20 +148,27 @@
     ]
   },
   {
-    "title": "Lek's Bakehouse",
-    "description": "A single-page website built for a friend, showcasing artistic desserts. Built using HTML, CSS, JavaScript, React, Next.js, with Tailwind CSS for styling. Deployed on Vercel.",
-    "details": "Lek's Bakehouse is a beautifully designed, single-page website created for a close friend who recently earned her certification in artistic dessert making.\n\nThis project serves as a digital portfolio, showcasing her elegant confections while reflecting modern frontend development techniques. Built using HTML, CSS, JavaScript, and React, the website is structured with Next.js and styled with Tailwind CSS to ensure a clean, minimalist aesthetic.\n\nSubtle animations, powered by Framer Motion, add life to the user experience, enhancing the visual appeal of each dessert displayed.\n\nThe site is hosted on Vercel, ensuring fast load times and responsiveness across all devices, providing an optimal user experience whether on desktop or mobile. Visitors are invited to explore a visually rich storybook of culinary craftsmanship, celebrating the art of baking at its finest.",
-    "url": "https://leks-bakehouse.vercel.app/",
-    "image": "/projectsImages/leks-bakehouse.png",
+    "title": "Bakehouse — Next.js Bakery Website",
+    "description": "A multi-page bakery website built with Next.js, React and Tailwind CSS, featuring cake pricing, a JSON-powered desserts page, gallery, ordering information, a validated enquiry form and responsive design.",
+    "details": "Bakehouse is a personal portfolio project. It was originally inspired by a friend's idea, but it is now developed independently as my own project and is not associated with any real business. I continued developing it to practise building a realistic frontend experience with Next.js, React and Tailwind CSS.\n\nThe site includes a homepage, signature collection, occasions section, gallery, cake prices, desserts, about, ordering, delivery and contact pages. The desserts page fetches structured data from a JSON file and displays each item in an alternating editorial layout. I also built interactive cake flavour and size selection, clickable occasion cards, hover animations and keyboard-accessible links. The contact page includes a cake enquiry form with controlled inputs, field validation and a WhatsApp message builder.\n\nThis project helped me practise reusable components, responsive layouts, data fetching with async/await, array mapping, conditional styling, form state, validation, routing with Next.js Link, accessibility testing and reviewing changes with Git before committing.\n\nBuilt with Next.js, React and Tailwind CSS, and deployed on Vercel.",
+    "url": "https://bakehouse-project.vercel.app/",
+    "image": "/projectsImages/bakehouse.png",
     "keywords": [
-      "HTML",
-      "CSS",
-      "JavaScript",
+      "Next.js",
       "React",
+      "JavaScript",
       "Tailwind",
-      "NPM",
-      "framer-motion",
-      "Next.js"
+      "Responsive Design",
+      "JSON",
+      "Async/Await",
+      "Form Validation",
+      "Data Fetching",
+      "Reusable Components",
+      "Accessibility",
+      "Keyboard Navigation",
+      "Git/GitHub",
+      "Vercel",
+      "Frontend Development"
     ]
   },
   {
