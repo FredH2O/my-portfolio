@@ -4,7 +4,7 @@
     "description": "A multi-page bakery website built with Next.js, React and Tailwind CSS, featuring cake pricing, a JSON-powered desserts page, gallery, ordering information, a validated enquiry form and responsive design.",
     "details": "Bakehouse is a personal portfolio project. It was originally inspired by a friend's idea, but it is now developed independently as my own project and is not associated with any real business. I continued developing it to practise building a realistic frontend experience with Next.js, React and Tailwind CSS.\n\nThe site includes a homepage, signature collection, occasions section, gallery, cake prices, desserts, about, ordering, delivery and contact pages. The desserts page fetches structured data from a JSON file and displays each item in an alternating editorial layout. I also built interactive cake flavour and size selection, clickable occasion cards, hover animations and keyboard-accessible links. The contact page includes a cake enquiry form with controlled inputs, field validation and a WhatsApp message builder.\n\nThis project helped me practise reusable components, responsive layouts, data fetching with async/await, array mapping, conditional styling, form state, validation, routing with Next.js Link, accessibility testing and reviewing changes with Git before committing.\n\nBuilt with Next.js, React and Tailwind CSS, and deployed on Vercel.",
     "url": "https://bakehouse-project.vercel.app/",
-    "image": "/projectsImages/bakehouse.png",
+    "image": "/projectsImages/optimized/bakehouse.webp",
     "keywords": [
       "Next.js",
       "React",
@@ -28,7 +28,7 @@
     "description": "Lightweight API testing tool built with React, TypeScript, Axios and Tailwind CSS, allowing users to send GET, POST, PUT and DELETE requests and inspect API responses.",
     "details": "RequestLab is a lightweight API testing tool built with React, TypeScript, Axios and Tailwind CSS. The project was created to practise working with REST APIs and build a practical developer-focused application from scratch.\n\nThe application supports GET, POST, PUT and DELETE requests, with support for custom JSON request headers and request bodies. API responses are displayed as formatted JSON alongside the HTTP status code and response time.\n\nRequestLab includes loading states, error handling, JSON validation, method-specific styling, and a responsive interface. React state is used to manage the request method, endpoint, headers, body, response data, status, loading state, errors, and response timing.\n\nThe project strengthened my understanding of HTTP methods, Axios, JSON parsing, TypeScript types, React state management, conditional rendering, error handling, reusable components, and responsive UI development with Tailwind CSS.\n\nBuilt with Vite and maintained with Git/GitHub.",
     "url": "https://requestlab-pi.vercel.app/",
-    "image": "/projectsImages/requestlab.png",
+    "image": "/projectsImages/optimized/requestlab.webp",
     "repository": "https://github.com/FredH2O/requestlab",
     "keywords": [
       "React",
@@ -57,7 +57,7 @@
     "description": "Modern responsive zoo website built with React, TypeScript and Vite, featuring interactive animal galleries, image lightboxes, animations, responsive navigation, and reusable components.",
     "details": "Zoo is a responsive single page application built with React, TypeScript and Vite. The project was designed as a complete frontend experience for a modern zoo, with a focus on clean component architecture, responsive layouts, and interactive UI.\n\nThe application includes dedicated sections for animals, tickets, and information about the zoo, with React Router handling navigation between pages. Interactive elements include Swiper carousels, animated content using AOS, responsive navigation, and a masonry-style photo gallery with a lightbox for viewing animal photography.\n\nThe project uses reusable React components, TypeScript types, CSS for responsive styling, and imported local assets to create a consistent visual identity. It also includes responsive behaviour across desktop, tablet, and mobile layouts, with animations used to enhance the browsing experience without overwhelming the content.\n\nBuilt with Vite and maintained with Git/GitHub, this project strengthened my experience with React component design, TypeScript, routing, third-party libraries, responsive CSS, animation, image galleries, and building a complete frontend application from scratch.",
     "url": "https://zoo-five-ecru.vercel.app/",
-    "image": "/projectsImages/zoo.png",
+    "image": "/projectsImages/optimized/zoo.webp",
     "repository": "https://github.com/FredH2O/zoo",
     "keywords": [
       "React",
@@ -81,7 +81,7 @@
     "description": "Full-stack web application for a Japanese-owned garage in Dublin, combining a custom WordPress backend with a modern React frontend. Built as a hands-on learning project to master WordPress development, ACF, REST API integration, and production React patterns.",
     "details": "DriveFlow is a bilingual (English/Japanese) garage website and booking platform built as a real-world learning project combining headless WordPress and React. The backend runs on WordPress with custom plugin architecture (driveflow-core), ACF for custom post types (Services, Bookings), and a RESTful API exposing data to the frontend.\n\nThe frontend is a React + Vite application styled with Tailwind CSS v4, featuring a minimal Japanese aesthetic with purple accent branding. The stack includes advanced topics like Application Passwords authentication, server-side Authorization header handling, custom post type registration, and API integration patterns. The project incorporates bilingual content management, dynamic service listings with custom field data, and booking functionality.\n\nBuilt on LocalWP for local development with a carefully structured Git workflow tracking only wp-content, this project deepened my understanding of WordPress plugin architecture, REST API security, authentication flows, React component design, and full-stack debugging across server and client layers.",
     "url": "https://driveflow-frontend.vercel.app",
-    "image": "/projectsImages/driveflow.png",
+    "image": "/projectsImages/optimized/driveflow.webp",
     "repository": "https://github.com/FredH2O/driveflow-backend",
     "keywords": [
       "WordPress",
@@ -106,7 +106,7 @@
     "description": "Front-end technical assessment recreating Wolfgang Digital's awards page for a junior web developer role, built with React and Framer Motion, followed by a live presentation and interview.",
     "details": "As part of a job application process, I was given a take-home test to recreate Wolfgang Digital's awards page as closely as possible within a limited timeframe, followed by a 15-minute interview and in-person presentation of my work.\n\nI rebuilt the page using React and Vite, styling it with Tailwind CSS and adding animations and micro-interactions with Framer Motion. The build included a responsive layout, an animated marquee footer, hover image previews, award filtering, and a contact form UI, using Swiper.js for carousels and Lucide/React Icons for iconography.\n\nThe project pushed me to closely study and reproduce real-world agency-level UI details, from smooth transitions to layout precision, while working under a tight deadline. It strengthened my component structure, responsive design, and animation skills, and gave me practical experience presenting technical work directly to a hiring team.",
     "url": "https://wolfgang-awards-page.vercel.app",
-    "image": "/projectsImages/wolfgang-awards.png",
+    "image": "/projectsImages/optimized/wolfgang-awards.webp",
     "keywords": [
       "React",
       "Vite",
@@ -125,7 +125,7 @@
     "description": "Volunteer Web Content Editor for HHT Ireland, helping manage website content through WordPress while improving page quality with SEO best practices and content editing.",
     "details": "Since January 2026, I've been volunteering as a Web Content Editor for HHT Ireland. My role involves editing and publishing website content in WordPress, improving pages using Yoast SEO, and ensuring content is clear, consistent, and easy to navigate.\n\nI work closely with the organisation through Google Drive for document sharing and regular Zoom meetings to discuss upcoming content, priorities, and website updates. The experience has strengthened my communication skills while giving me hands-on experience maintaining a live website used by real visitors.\n\nWorking on a production website has also helped me become more confident using WordPress as a content management system, following SEO best practices, and collaborating with others in a real-world environment.",
     "url": "https://hhtireland.org/",
-    "image": "/projectsImages/hhtireland.png",
+    "image": "/projectsImages/optimized/hhtireland.webp",
     "keywords": [
       "WordPress",
       "Content Editing",
@@ -143,7 +143,7 @@
     "description": "Volunteer web developer helping with WordPress layout improvements, especially the events page, while receiving feedback from the site owner and a senior developer.",
     "details": "I volunteered with Greenhouse Culture to help improve their WordPress website layout, with a particular focus on the events page.\n\nI received regular feedback from the website owner and a senior developer on what needed to be changed, which helped me understand how design decisions are reviewed and refined in a real project. The senior developer also helped me get set up with Docker for local development, although my experience there was very basic and mainly involved starting and stopping the container.\n\nThis experience helped me build confidence working on an existing website, responding to feedback, improving page layout and collaborating with more experienced people.",
     "url": "https://greenhouseculture.ie/",
-    "image": "/projectsImages/greenhouseculture.png",
+    "image": "/projectsImages/optimized/greenhouseculture.webp",
     "keywords": [
       "WordPress",
       "Layout Design",
@@ -159,7 +159,7 @@
     "description": "Personal project practicing modern front-end development, a Japanese-garden-themed website built with Next.js, TypeScript, React, and Tailwind CSS, with a focus on clean UI/UX and interactive design.",
     "details": "Zenscape is a personal project I built to sharpen my front-end skills and explore modern UI/UX principles through a Japanese garden themed site. I used Next.js with the app directory structure, TypeScript for type safety, and Tailwind CSS for responsive, utility-first styling.\n\nI brought the interface to life with Framer Motion for smooth animations and micro-interactions, and used ReactBits for prebuilt, customizable components to speed up UI development. I also worked with next/font for font optimization and structured the project around a modular, reusable component architecture.\n\nThis project let me experiment more freely with front-end techniques than a client or test project would allow, from interactive design patterns to a fully cohesive app structure, and pushed me to think about clean UI/UX design as much as functionality. It's one of the builds I'm most proud of for how complete and polished the end result feels.",
     "url": "https://zenscape-rho.vercel.app",
-    "image": "/projectsImages/zenscape.png",
+    "image": "/projectsImages/optimized/zenscape.webp",
     "keywords": [
       "Next.js",
       "TypeScript",
@@ -176,7 +176,7 @@
     "description": "A single-page travel application showcasing hotels with information fetched dynamically. Built with React, Tailwind CSS, and Axios.",
     "details": "Moonway Travels is a sleek and responsive single-page travel application designed to give users a quick, elegant overview of hotels and accommodations. The project was built using React for the interactive UI, Tailwind CSS for fast and consistent styling, and Axios to dynamically fetch hotel data from an external API. I designed the layout to be intuitive and user-friendly, with clean sections showcasing hotel names, descriptions, and images. Each part of the UI updates smoothly without full page reloads, highlighting my understanding of component-based architecture and asynchronous JavaScript.\n\nThis website was originally built as part of a frontend development test for 'Sunway Travels.' Although I wasn't selected for the role, it turned into a valuable experience—I learned a tremendous amount in just a few days. It was a time trial challenge that pushed me to work quickly, think clearly, and execute cleanly under pressure. I'm proud of how much I accomplished in a short span, and this project remains a key milestone in my learning journey.",
     "url": "https://fredh2o.github.io/moonway-travel/",
-    "image": "/projectsImages/moonway-travel-image.jpg",
+    "image": "/projectsImages/optimized/moonway-travel-image.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "React", "Axios"]
   },
   {
@@ -184,7 +184,7 @@
     "description": "WordPress website for a pet adoption charity, combining custom PHP templates with Elementor page building for flexible, easy-to-manage content.",
     "details": "Pets Ireland is a WordPress site built locally with LocalWP to practice a real-world content management workflow for a pet adoption organisation. I used an Astra child theme with custom PHP templates for dynamic pages like Adoption Tips, Event Archive, and Pet Archive, pulling content with WP_Query, while using Elementor for static informational pages and the Adoption Spotlight page.\n\nI set up Custom Post Types and Advanced Custom Fields so admins can manage pet listings and events directly from the WordPress dashboard, added a Contact Form 7 form, and built a fully custom footer through the child theme to match the site's branding. I also experimented with Intercom chatbot flows to explore basic automated user support.\n\nThe project deepened my understanding of separating dynamic PHP-driven content from visual Elementor layouts, structuring layouts with Flexbox inside Elementor containers, and building admin-friendly content structures with Custom Post Types.",
     "url": "https://github.com/FredH2O/pets-ireland",
-    "image": "/projectsImages/pets-ireland.png",
+    "image": "/projectsImages/optimized/pets-ireland.webp",
     "keywords": [
       "WordPress",
       "PHP",
@@ -202,7 +202,7 @@
     "description": "A sleek, responsive news web app built with Next.js and React. Styled with Tailwind CSS and powered by dynamic API integration via Axios, it delivers real-time headlines in a clean single-page experience. Fully deployed on Vercel.",
     "details": "Next News is a sleek, real-time news web app designed for a modern, dynamic user experience.\n\nBuilt using Next.js and React, this single-page app highlights your growing expertise in full-stack frontend development. Powered by Axios, it fetches up-to-the-minute news from dynamic APIs, ensuring smooth and efficient content delivery.\n\nTailwind CSS is employed for styling, providing a clean, crisp, and fully responsive design across all devices. Deployed on Vercel, the app loads instantly and features a minimalist design, keeping users focused on the latest headlines.\n\nMore than just a portfolio project, Next News demonstrates your ability to create professional-grade applications that combine utility, aesthetic appeal, and modern tools seamlessly into a powerful user experience.",
     "url": "https://nextnews-app.vercel.app/",
-    "image": "/projectsImages/next-news.png",
+    "image": "/projectsImages/optimized/next-news.webp",
     "keywords": [
       "HTML",
       "CSS",
@@ -219,7 +219,7 @@
     "description": "A stylish landing page for a café, highlighting its menu and ambiance with a clean, modern design.",
     "details": "Café Bianco is a modern, single-page landing site built to evoke the cozy elegance of a European-style café.\n\nThis project focused on presenting the café's atmosphere, menu highlights, and call-to-action through a minimal yet classy layout. I paid special attention to visual harmony, spacing, and subtle transitions to reflect a polished brand image.\n\nAlthough it’s a simple concept, I treated this project as a design refinement challenge—balancing aesthetics with clarity, and structure with softness. Every section was hand-crafted using only React and styled with custom Tailwind CSS utilities.\n\nBuilding this helped me sharpen my frontend skills, especially with layout responsiveness and UI storytelling.",
     "url": "https://fredh2o.github.io/cafe-bianco",
-    "image": "/projectsImages/cafe-bianco-image.png",
+    "image": "/projectsImages/optimized/cafe-bianco-image.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "React"]
   },
   {
@@ -227,7 +227,7 @@
     "description": "An e-commerce demo for a clothing brand, featuring a trendy design and user-friendly layout.",
     "details": "Flex Trap Clothing is a bold, fashion-forward e-commerce concept designed to simulate the experience of shopping at a real-world online store.\n\nI built this as a personal design and coding challenge, focusing on layout, structure, and smooth user interaction. From the hero banner to the product highlights, every section was crafted to capture a modern streetwear vibe, complete with bold fonts, clean visuals, and an easy-to-navigate interface.\n\nThis project helped me grasp the fundamentals of e-commerce UI design and improved my understanding of how to balance style with usability. While it doesn’t include advanced features like a cart or authentication, it was an important step in developing a product-first mindset.\n\nBuilt using pure HTML, CSS, and JavaScript, this project pushed the boundaries of what’s possible without frameworks, relying solely on the basics to create a polished experience.",
     "url": "https://fredh2o.github.io/Flex-Trap-Clothing.co/",
-    "image": "/projectsImages/flex-trap-clothing.png",
+    "image": "/projectsImages/optimized/flex-trap-clothing.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "Tailwind"]
   },
   {
@@ -235,7 +235,7 @@
     "description": "A web app for houseplant enthusiasts, providing tips on care, origins, and temperature requirements for various plants.",
     "details": "Plant Care is a cozy, knowledge-rich web application built for fellow houseplant lovers. It serves as a quick guide to essential plant care tips—including origin information, temperature needs, and care instructions for a variety of common houseplants.\n\nThe data is fetched dynamically through an API using Axios, and presented in a clean, scrollable layout styled with TailwindCSS. The entire interface is designed to be beginner-friendly, making it a handy tool for both seasoned plant parents and curious newcomers.\n\nThis project gave me more practice with handling external data, building reusable components, and presenting information in a calming, organized format. I enjoyed mixing React logic with a green aesthetic—it was like coding in a little indoor jungle.\n\nIt’s one of those projects that reflects my personal interests and lets my frontend skills grow alongside my plants.",
     "url": "https://fredh2o.github.io/plant-care/",
-    "image": "/projectsImages/plant-care-guide.png",
+    "image": "/projectsImages/optimized/plant-care-guide.webp",
     "keywords": [
       "HTML",
       "CSS",
@@ -251,7 +251,7 @@
     "description": "This project showcases a responsive gym website with key sections such as facilities, membership plans, and programs. Built with HTML, CSS, JavaScript, and Bootstrap, it demonstrates a clean design and practical application of web development skills.",
     "details": "This Gym Website was built as part of my early exploration into responsive design and layout structuring. It features essential sections like facilities, training programs, and membership plans—mimicking a real gym’s online presence.\n\nI used Bootstrap to accelerate layout creation and ensure responsiveness across devices, while enhancing the experience with custom CSS and a touch of JavaScript for interactivity.\n\nThis project helped me build confidence with Bootstrap’s grid system and components, and it taught me how to create a structured, visually appealing layout from scratch.\n\nThough it’s a simple static site, it was a key milestone in my frontend journey—one of those early wins that showed me I could bring professional-looking websites to life.",
     "url": "https://fredh2o.github.io/Gym-Website/",
-    "image": "/projectsImages/gym-website.png",
+    "image": "/projectsImages/optimized/gym-website.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "BootStrap"]
   },
   {
@@ -259,7 +259,7 @@
     "description": "A React app showcasing bakery items with dynamic features like add-to-cart, responsive design, and detail modals. Built with React and Bootstrap, it highlights skills in state management and modern frontend development.",
     "details": "Pence's Bakery is a fully responsive React application crafted to display a tempting array of baked goods. It features interactive elements like item modals, add-to-cart functionality, and detailed views—all presented with a clean and welcoming design.\n\nThe project started as a personal challenge to practice state management and dynamic rendering in React. I used Bootstrap initially, but later added TailwindCSS touches for better styling control and consistency.\n\nWorking on this app sharpened my understanding of component structure, props, and hooks—especially how to manage local state for cart operations and modal visibility.\n\nIt was a fun project that not only tested my frontend skills but also helped me think more like a product designer, balancing visuals with functionality.",
     "url": "https://fredh2o.github.io/Bakery-Shop/",
-    "image": "/projectsImages/bakery.png",
+    "image": "/projectsImages/optimized/bakery.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "React", "Tailwind"]
   },
   {
@@ -267,7 +267,7 @@
     "description": "Of course, what is a portfolio without a responsive web app displaying real-time weather for any location? Built with HTML, CSS, and JavaScript, it features location search, dynamic updates, and animated weather icons, showcasing skills in API integration and clean, responsive design.",
     "details": "This Weather App was one of my first real experiences working with third-party APIs. It fetches real-time weather data from an open API based on user input and displays information like temperature, conditions, and location in a clean UI.\n\nBuilding this helped me understand how to work with asynchronous JavaScript, handle user input dynamically, and parse JSON responses from external services.\n\nI combined TailwindCSS with vanilla JavaScript to create a modern, responsive design with minimal code and clean utility classes. I also experimented with animated weather icons to enhance the visual feedback.\n\nIt may be a common project, but it taught me foundational frontend skills that I still use today—especially how to make apps that feel alive and interactive.",
     "url": "https://fredh2o.github.io/Weather-App/",
-    "image": "/projectsImages/weather.png",
+    "image": "/projectsImages/optimized/weather.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "Tailwind", "API"]
   },
   {
@@ -275,7 +275,7 @@
     "description": "Random Dog Breed Info is a React-based app that retrieves and displays information about various dog breeds using a public API, featuring responsive design and smooth animations.",
     "details": "This app generates random dog breeds each time the user interacts with it, displaying details such as breed characteristics, temperament, and images.\n\nThe data is fetched from a public API, ensuring that users receive up-to-date information with each random dog displayed. The app features a clean, responsive design that works seamlessly across both mobile and desktop devices.\n\nSmooth animations enhance the user experience, making the process of discovering new dog breeds both fun and engaging.",
     "url": "https://fredh2o.github.io/Random-Dog-Breed-Info/",
-    "image": "/projectsImages/dog-info.png",
+    "image": "/projectsImages/optimized/dog-info.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "React", "Tailwind", "API"]
   },
   {
@@ -283,7 +283,7 @@
     "description": "Joke Generator is a fun, interactive web app built with HTML, CSS, and JavaScript that generates random jokes with a click, providing users with a humorous break. It's easily customizable and great for learning front-end development.",
     "details": "The app allows users to click a button to generate a random joke, providing an entertaining and lighthearted experience. The jokes are fetched from a public API, ensuring a fresh and unpredictable selection each time.\n\nDesigned with simplicity in mind, the app's interface is clean and user-friendly. It’s also fully responsive, offering a smooth experience on both desktop and mobile devices.\n\nThis project is perfect for beginners looking to practice working with APIs, handling user interactions, and styling with CSS.",
     "url": "https://fredh2o.github.io/Joke-Generator/",
-    "image": "/projectsImages/joke-generator.png",
+    "image": "/projectsImages/optimized/joke-generator.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "API"]
   },
   {
@@ -291,7 +291,7 @@
     "description": "Rock Paper Scissors is a web-based game where you play against a computer opponent. Developed with HTML, CSS, and JavaScript, it features score tracking and a responsive design for desktop and mobile.",
     "details": "This simple yet entertaining game allows users to play Rock, Paper, Scissors against a computer opponent. The game features real-time score tracking to enhance the competitive experience.\n\nDeveloped using basic HTML, CSS, and JavaScript, it serves as a solid foundation for practicing logic and interactivity in web development. The app is designed to be fully responsive, ensuring that users can enjoy it on both desktop and mobile devices.\n\nThis project was part of my challenge during my time at Cenit College / eCollege, where I honed my skills in HTML, CSS, and JavaScript through hands-on projects.",
     "url": "https://fredh2o.github.io/Rock-Paper-Scissor-Game/",
-    "image": "/projectsImages/rock-paper-scissors.png",
+    "image": "/projectsImages/optimized/rock-paper-scissors.webp",
     "keywords": ["HTML", "CSS", "JavaScript"]
   },
   {
@@ -299,7 +299,7 @@
     "description": "This is a simple quiz game built with HTML, CSS, and JavaScript. The game features multiple-choice questions and keeps track of the player's score. It also utilizes lodash for utility functions and Bootstrap Icons for a polished interface.",
     "details": "The JavaScript Quiz app presents users with multiple-choice questions, testing their knowledge on various topics. The game tracks the player's score as they progress through the quiz, providing immediate feedback on their answers.\n\nTo enhance the app's functionality and performance, lodash is used for utility functions like randomizing questions and shuffling answers. Bootstrap Icons are implemented to give the interface a polished, visually appealing design.\n\nThis project demonstrates the use of JavaScript for interactive content, managing state, and working with external libraries for added functionality.",
     "url": "https://fredh2o.github.io/Javascript-Quiz/",
-    "image": "/projectsImages/javascript-quiz.png",
+    "image": "/projectsImages/optimized/javascript-quiz.webp",
     "keywords": ["HTML", "CSS", "JavaScript"]
   },
   {
@@ -307,7 +307,7 @@
     "description": "The To-Do List Web App helps manage tasks with features to add, edit, delete, and mark as complete. Built with JavaScript, HTML, and CSS, it’s responsive and uses Confetti.js to celebrate completing all tasks.",
     "details": "The To-Do List app allows users to manage their daily tasks by adding, editing, deleting, and marking tasks as complete. Each task has a checkbox that users can check when finished, providing clear visual feedback.\n\nIn addition to basic functionality, the app uses Confetti.js to add a fun and celebratory animation when all tasks are completed, enhancing the user experience. The app is fully responsive, ensuring it works well across desktop and mobile devices.\n\nThis project showcases fundamental JavaScript skills, including DOM manipulation, event handling, and maintaining state with local storage to persist tasks across sessions.",
     "url": "https://fredh2o.github.io/To-Do-List/",
-    "image": "/projectsImages/todo-list.png",
+    "image": "/projectsImages/optimized/todo-list.webp",
     "keywords": ["HTML", "CSS", "JavaScript"]
   },
   {
@@ -315,7 +315,7 @@
     "description": "Random Food Recipe Generator is a fun and interactive web app that provides users with random recipes at the click of a button. Built with HTML, CSS, and JavaScript, it fetches delicious recipes from an API and displays key details such as ingredients and images. Perfect for meal inspiration and exploring new dishes!",
     "details": "The Random Food Recipe Generator is a web app that allows users to discover new recipes at random by simply clicking a button. The app fetches a random recipe from a public API, displaying key details such as the recipe's ingredients, cooking instructions, and an image of the final dish.\n\nThe app is built using HTML, CSS, and JavaScript, with a focus on interactive design and API integration. It’s fully responsive, making it accessible on both desktop and mobile devices. This project is perfect for users looking to explore new dishes and find inspiration for their next meal.\n\nBy leveraging the power of APIs, the app demonstrates how to fetch and display dynamic content in a clean and user-friendly interface.",
     "url": "https://fredh2o.github.io/food-recipe/",
-    "image": "/projectsImages/food-recipe.png",
+    "image": "/projectsImages/optimized/food-recipe.webp",
     "keywords": ["HTML", "CSS", "JavaScript", "API"]
   }
 ]
