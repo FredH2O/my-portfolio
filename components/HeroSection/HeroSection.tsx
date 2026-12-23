@@ -4,9 +4,9 @@ import { ArrowRight } from "lucide-react";
 
 // Each object becomes one stat bar in the character sheet.
 const stats = [
-  { name: "React", note: "Learning fast", width: "w-[72%]" },
-  { name: "WordPress", note: "Live site experience", width: "w-[78%]" },
-  { name: "Problem solving", note: "10 years in logistics", width: "w-[90%]" },
+  { name: "React", note: "Learning fast", width: "w-[69%]" },
+  { name: "WordPress", note: "Live site experience", width: "w-[72%]" },
+  { name: "Problem solving", note: "10 years in logistics", width: "w-[86%]" },
 ];
 
 const HeroSection = () => {
