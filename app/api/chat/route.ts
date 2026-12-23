@@ -1,10 +1,28 @@
 import { NextRequest, NextResponse } from "next/server";
-import portfolioKnowlodge from "@/app/data/portfolioKnowledge.json";
+import portfolioKnowledge from "@/app/data/portfolioKnowledge.json";
+
+const GEMINI_MODEL = "gemini-3.5-flash-lite";
+const GEMINI_TIMEOUT_MS = 15_000;
 
 export async function POST(req: NextRequest) {
   const { messages } = await req.json();
 
-  const portfolioContext = JSON.stringify(portfolioKnowlodge, null, 2);
+  if (!Array.isArray(messages) || messages.length === 0) {
+    return NextResponse.json(
+      { reply: "Send me a message about Fred or his projects first." },
+      { status: 400 },
+    );
+  }
+
+  if (!process.env.GEMINI_API_KEY) {
+    console.error("GEMINI_API_KEY is missing");
+    return NextResponse.json(
+      { reply: "The chat assistant is not available right now." },
+      { status: 500 },
+    );
+  }
+
+  const portfolioContext = JSON.stringify(portfolioKnowledge, null, 2);
 
   const systemPrompt = `
 You are "Fred's Assistant", a chat widget on Fred's portfolio site.
@@ -39,34 +57,48 @@ Tone rules:
 - If something is not provided, say you don't know.
 `;
 
-  const contents = [
-    {
-      role: "user",
-      parts: [{ text: systemPrompt }],
-    },
-    {
-      role: "model",
-      parts: [{ text: "Got it, I'll follow these rules." }],
-    },
-    ...messages.map((m: any) => ({
-      role: m.role === "user" ? "user" : "model",
-      parts: [{ text: m.text }],
-    })),
-  ];
+  // Only send the latest part of the conversation.
+  // This keeps the request smaller and faster.
+  const contents = messages.slice(-12).map((m: any) => ({
+    role: m.role === "user" ? "user" : "model",
+    parts: [{ text: String(m.text ?? "").slice(0, 1000) }],
+  }));
 
   try {
     const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent?key=${process.env.GEMINI_API_KEY}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`,
       {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ contents }),
+        headers: {
+          "Content-Type": "application/json",
+          "x-goog-api-key": process.env.GEMINI_API_KEY,
+        },
+        body: JSON.stringify({
+          systemInstruction: {
+            parts: [{ text: systemPrompt }],
+          },
+          contents,
+          generationConfig: {
+            maxOutputTokens: 300,
+          },
+        }),
+        signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS),
       },
     );
 
     if (!response.ok) {
       const errText = await response.text();
       console.error("Gemini API Error:", response.status, errText);
+
+      if (response.status === 429 || response.status === 503) {
+        return NextResponse.json(
+          {
+            reply:
+              "The chat is busy right now. Give it a few seconds and try again.",
+          },
+          { status: 503 },
+        );
+      }
 
       return NextResponse.json(
         { reply: "Something went wrong talking to the assistant." },
@@ -77,12 +109,24 @@ Tone rules:
     const data = await response.json();
 
     const reply =
-      data?.candidates?.[0]?.content?.parts?.[0]?.text ??
-      "Sorry, I couldn't generate a response right now.";
+      data?.candidates?.[0]?.content?.parts
+        ?.map((part: any) => part.text ?? "")
+        .join("") || "Sorry, I couldn't generate a response right now.";
 
     return NextResponse.json({ reply });
-  } catch (error) {
+  } catch (error: any) {
     console.error(error);
+
+    if (error?.name === "TimeoutError" || error?.name === "AbortError") {
+      return NextResponse.json(
+        {
+          reply:
+            "The chat took too long to answer. Give it a few seconds and try again.",
+        },
+        { status: 503 },
+      );
+    }
+
     return NextResponse.json(
       { reply: "Something went wrong. Try again in a moment." },
       { status: 500 },

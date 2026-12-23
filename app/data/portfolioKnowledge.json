@@ -1,90 +1,194 @@
 {
   "about": {
-    "name": "Frederico Huertas",
-    "title": "Web Developer",
-    "summary": "Career-changing web developer with hands-on experience building React frontends and custom WordPress solutions. After more than a decade in logistics and operations, I transitioned into web development through self-directed learning and volunteer work, contributing to live websites for charities and community organisations. Particularly interested in the intersection of React, WordPress, and headless CMS architecture.",
+    "availability": "Open to junior frontend, junior web developer, internship and apprenticeship opportunities in Dublin or remote within Ireland.",
+    "background": "Fred became interested in web development after using a web application at work to organise orders. Bugs and behaviour he did not understand made him curious about how websites worked, and that curiosity eventually became a serious career change.",
+    "location": "Dublin, Ireland",
+    "name": "Fred Huertas",
+    "preferredName": "Erick",
     "socials": {
-      "linkedin": "https://www.linkedin.com/in/fred-huertas/",
+      "contact": "https://fredcodes.com/contact",
       "github": "https://github.com/FredH2O",
-      "instagram": "https://www.instagram.com/fred_h2o_/"
+      "instagram": "https://www.instagram.com/fred_h2o_/",
+      "linkedin": "https://www.linkedin.com/in/fred-huertas/",
+      "portfolio": "https://fredcodes.com/"
+    },
+    "summary": "Career changer with around ten years of experience in logistics and delivery operations. Fred has spent the last few years learning web development through structured study, self directed practice, personal projects and volunteer work. His recent focus is JavaScript and React, alongside HTML, CSS, Next.js, Tailwind CSS and WordPress. He is looking for his first junior web developer role, internship or apprenticeship where he can keep learning while contributing to real projects.",
+    "title": "Junior Frontend and Web Developer",
+    "workEligibility": "Irish citizen and eligible to work in Ireland."
+  },
+  "assistantNotes": [
+    "Call the project Bakehouse.",
+    "Bakehouse is Fred's personal portfolio project, not a live business website.",
+    "Fred did not build the original HHT Ireland or Greenhouse Culture websites.",
+    "His volunteer roles came through Dublin City Volunteer Centre.",
+    "Do not claim Fred is experienced with PHP, TypeScript, Docker, Node.js or cloud platforms.",
+    "Do not invent employers, clients, qualifications, dates or project results that are not included in this file.",
+    "If information is missing, say that it is not available and suggest contacting Fred through the portfolio contact page."
+  ],
+  "education": [
+    {
+      "course": "Web Development",
+      "details": "Studied web development through Cenit College and ICT Skillnet, recorded as NFQ Level 6 study.",
+      "name": "Cenit College"
+    },
+    {
+      "course": "Responsive Web Design",
+      "details": "Completed online study focused on responsive web design.",
+      "name": "eCollege"
+    },
+    {
+      "course": "JavaScript, React and Frontend Development",
+      "details": "Continues learning through freeCodeCamp, Udemy, documentation, personal projects and volunteer work.",
+      "name": "Self Directed Learning"
     }
-  },
-  "skills": {
-    "frontend": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "React",
-      "Next.js",
-      "Tailwind CSS"
-    ],
-    "backend": ["WordPress", "PHP"],
-    "tools": ["Git", "GitHub", "Vercel", "Visual Studio Code", "LocalWP"]
-  },
+  ],
   "experience": [
     {
       "company": "HHT Ireland",
-      "role": "Volunteer Web Content Editor",
-      "period": "Jan 2026 – Present",
-      "via": "Dublin City Council",
-      "summary": "Manages and publishes content on a live WordPress/Divi website for a registered Irish charity, contributing to content updates and SEO improvements.",
       "highlights": [
-        "Publishes and maintains content on a live production WordPress/Divi website.",
-        "Creates SEO-optimised blog posts using Yoast SEO, including focus keyphrases, meta descriptions, slugs and excerpts.",
-        "Updates patient stories, hero images, page titles and permalinks while following production best practices.",
-        "Works with sensitive health-related content and collaborates with the charity's founder on content planning and publishing."
+        "Publishes and maintains content on a live WordPress and Divi website.",
+        "Creates and improves blog posts using Yoast SEO, including focus keyphrases, meta descriptions, slugs and excerpts.",
+        "Updates patient stories, hero images, page titles, links and calls to action.",
+        "Checks that page content and call to action boxes work properly on mobile.",
+        "Works carefully with sensitive health related content and collaborates with the charity team on publishing."
       ],
-      "technologies": ["WordPress", "Divi", "Yoast SEO", "SEO"]
+      "period": "January 2026 to Present",
+      "role": "Volunteer Web Content Editor",
+      "summary": "Volunteer role helping maintain a live WordPress and Divi website for an Irish charity. Fred did not build the original website. He publishes and edits content, updates pages and images, and helps improve posts for search engines.",
+      "technologies": [
+        "WordPress",
+        "Divi",
+        "Yoast SEO",
+        "SEO",
+        "Content Management",
+        "Responsive Design"
+      ],
+      "url": "https://hhtireland.org/",
+      "via": "Dublin City Volunteer Centre"
     },
     {
       "company": "Greenhouse Culture",
-      "role": "Volunteer Web Developer",
-      "period": "Aug 2025 – Present",
-      "via": "Dublin City Council",
-      "summary": "Builds and customises WordPress themes using PHP while collaborating with a senior developer in an agency-style workflow.",
       "highlights": [
-        "Builds and customises WordPress themes using PHP and the WordPress template hierarchy.",
-        "Develops dynamic, responsive event and content templates.",
-        "Migrated a drag-and-drop event gallery from jQuery to vanilla JavaScript using SortableJS.",
-        "Diagnosed and resolved PHP meta box callback issues during development.",
-        "Maintains local development environments with Docker and Local by Flywheel.",
-        "Uses Git and GitHub for version control and team collaboration."
+        "Improved page layout, with a particular focus on the events page.",
+        "Responded to detailed feedback from the site owner and a Principal Web Engineer.",
+        "Learned how to work inside an existing website instead of starting from a blank project.",
+        "Used Git and GitHub as part of the collaboration process.",
+        "Had basic exposure to a Docker based local setup, mainly starting and stopping the container."
       ],
+      "period": "2025",
+      "role": "Volunteer Frontend and Layout Contributor",
+      "summary": "Volunteer contribution to an existing WordPress website. Fred did not build the original website. He mainly worked on layout improvements, especially the events page, and learned from regular feedback from the site owner and a Principal Web Engineer.",
       "technologies": [
-        "PHP",
         "WordPress",
-        "JavaScript",
-        "SortableJS",
-        "Docker",
-        "Local by Flywheel",
+        "Layout Design",
+        "Responsive Design",
         "Git",
-        "GitHub"
+        "GitHub",
+        "Collaboration",
+        "Feedback"
+      ],
+      "url": "https://greenhouseculture.ie/",
+      "via": "Dublin City Volunteer Centre"
+    },
+    {
+      "company": "Logistics and Delivery Operations",
+      "highlights": [
+        "Worked in logistics and delivery operations for around ten years.",
+        "Used web based systems to organise and manage orders.",
+        "Developed an interest in web development after becoming curious about bugs and unexpected behaviour in a work application."
+      ],
+      "period": "2012 to 2023",
+      "role": "Operations and Delivery Roles",
+      "summary": "Around ten years of experience in logistics, delivery operations and fast paced operational work before changing career into web development. This background gave Fred practical experience with organisation, reliability, problem solving, teamwork and working under pressure.",
+      "technologies": [
+        "Operations",
+        "Order Management",
+        "Problem Solving",
+        "Teamwork"
       ]
+    }
+  ],
+  "hobbies": [
+    {
+      "description": "Enjoys action RPGs and other games, especially Path of Exile 2 and Dead by Daylight.",
+      "name": "Gaming"
+    },
+    {
+      "description": "Creates gaming videos and short form content for YouTube and TikTok.",
+      "name": "Content creation"
+    },
+    {
+      "description": "Enjoys cooking Filipino food, including Filipino spaghetti and menudo.",
+      "name": "Filipino cooking"
+    },
+    {
+      "description": "Enjoys running and has personal 5K and 10K goals.",
+      "name": "Running"
+    },
+    {
+      "description": "Curious about 3D, Blender and interactive web experiences.",
+      "name": "Creative technology"
     }
   ],
   "projects": [
     {
-      "title": "DriveFlow",
-      "type": "Full-stack web application",
-      "summary": "Headless WordPress and React garage management platform built for a Japanese-owned garage in Dublin. Combines a custom WordPress backend with a React frontend, focusing on REST API integration, custom post types, authentication, and modern frontend development.",
+      "highlights": [
+        "Homepage with hero, story, signature collection, occasions, reviews and calls to action.",
+        "Cake prices page with interactive flavour and size selection.",
+        "Desserts page that fetches JSON data and displays it in an alternating editorial layout.",
+        "Gallery, about, ordering, delivery and contact pages.",
+        "Clickable occasion cards with hover animation and keyboard accessible links.",
+        "Cake enquiry form with controlled inputs, field validation and a WhatsApp message builder using dummy contact details.",
+        "Responsive design across desktop and mobile."
+      ],
+      "summary": "A multi page bakery website developed independently as Fred's personal portfolio project. It was originally inspired by a friend's idea, but it is not a live business website and is not associated with a real bakery. Fred continues to use it to practise modern frontend development, reusable components, responsive layouts, data fetching, form validation and accessibility.",
       "technologies": [
-        "WordPress",
+        "Next.js",
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "JSON",
+        "Async and Await",
+        "Form Validation",
+        "Responsive Design",
+        "Accessibility",
+        "Vercel"
+      ],
+      "title": "Bakehouse",
+      "type": "Personal Next.js bakery website project",
+      "url": "https://bakehouse-project.vercel.app/"
+    },
+    {
+      "summary": "A garage booking and management project exploring a React frontend connected to WordPress through a custom REST API plugin. Fred used it to practise API integration, structured content, booking flows and connecting a modern frontend to a WordPress backend.",
+      "technologies": [
         "React",
         "Vite",
         "Tailwind CSS",
-        "Advanced Custom Fields",
+        "WordPress",
         "REST API",
-        "Custom Post Types",
-        "Headless CMS",
+        "Custom WordPress Plugin",
         "LocalWP",
-        "Git/GitHub"
+        "Git",
+        "GitHub"
       ],
+      "title": "DriveFlow",
+      "type": "Garage booking web application project",
       "url": "https://driveflow-frontend.vercel.app"
     },
     {
-      "title": "Wolfgang Digital Awards Page",
-      "type": "Frontend technical assessment",
-      "summary": "Frontend recreation of Wolfgang Digital's awards page built as part of a junior web developer technical test. Focused on responsive design, animations, UI accuracy, and presenting technical work during an interview.",
+      "summary": "A Dublin transport project focused on Luas departure information and making public transport data easier to browse. Fred has ideas to expand it with more transport services and safer stop selection to prevent invalid input.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "JavaScript",
+        "API Data",
+        "Responsive Design"
+      ],
+      "title": "Eire Commute",
+      "type": "Public transport web application project"
+    },
+    {
+      "summary": "A responsive recreation of Wolfgang Digital's awards page built for a junior web developer technical assessment. Fred focused on layout accuracy, animation, responsive behaviour and presenting his technical decisions during the interview process.",
       "technologies": [
         "React",
         "Vite",
@@ -92,104 +196,153 @@
         "Framer Motion",
         "Swiper.js",
         "Responsive Design",
-        "UI Animation",
         "Vercel"
       ],
+      "title": "Wolfgang Digital Awards Page",
+      "type": "Frontend technical assessment",
       "url": "https://wolfgang-awards-page.vercel.app"
     },
     {
-      "title": "HHT Ireland",
-      "type": "Volunteer web content project",
-      "summary": "Volunteer Web Content Editor role maintaining a live WordPress website for an Irish charity. Involves content publishing, SEO improvements, page updates, and working collaboratively with the organisation.",
+      "summary": "Ongoing volunteer work maintaining content on a live Irish charity website built with WordPress and Divi. Fred helps with posts, page updates, images, calls to action and SEO improvements.",
       "technologies": [
         "WordPress",
         "Divi",
         "Yoast SEO",
         "SEO",
         "Content Management",
-        "Google Drive",
         "Collaboration"
       ],
+      "title": "HHT Ireland",
+      "type": "Volunteer WordPress content project",
       "url": "https://hhtireland.org/"
     },
     {
-      "title": "Greenhouse Culture",
-      "type": "Volunteer web development project",
-      "summary": "Volunteer Web Developer role working with WordPress, PHP, and website improvements alongside an experienced engineering team. Focused on theme customisation, frontend improvements, plugins, and collaborative development workflows.",
+      "title": "Custom WordPress Theme",
+      "type": "Local WordPress theme project",
+      "summary": "A custom WordPress theme Fred built locally using LocalWP. He used WordPress PHP template functions to retrieve and display content from the WordPress backend and practised theme structure, templates and styling. The project currently runs locally rather than on public WordPress hosting.",
       "technologies": [
         "WordPress",
         "PHP",
-        "GitHub",
-        "Docker",
+        "HTML",
+        "CSS",
+        "LocalWP",
+        "Theme Development"
+      ]
+    },
+    {
+      "summary": "Volunteer contribution to an existing WordPress website, mainly improving layout and the events page while responding to feedback from the site owner and a Principal Web Engineer.",
+      "technologies": [
+        "WordPress",
+        "Layout Design",
         "Responsive Design",
-        "Plugins",
-        "Frontend Development",
+        "Git",
+        "GitHub",
         "Collaboration"
       ],
+      "title": "Greenhouse Culture",
+      "type": "Volunteer WordPress layout project",
       "url": "https://greenhouseculture.ie/"
     },
     {
-      "title": "Zenscape",
-      "type": "Frontend web application",
-      "summary": "Japanese garden themed website built to practice modern frontend development, focusing on clean UI/UX, animations, and reusable component architecture.",
+      "summary": "A calm Japanese garden themed website built to practise modern frontend development, clean UI, animation and reusable component structure.",
       "technologies": [
         "Next.js",
-        "TypeScript",
         "React",
         "Tailwind CSS",
         "Framer Motion",
-        "UI/UX Design",
+        "UI Design",
         "Vercel",
         "GitHub"
       ],
+      "title": "Zenscape",
+      "type": "Japanese garden themed frontend project",
       "url": "https://zenscape-rho.vercel.app"
     },
     {
-      "title": "Lek's Bakehouse",
-      "type": "Business website",
-      "summary": "Single-page website created for a friend's dessert business, showcasing artistic desserts through a clean, responsive design with modern frontend techniques.",
+      "summary": "A zoo themed frontend project used to practise page structure, visual presentation, responsive layouts and reusable components.",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Responsive Design",
+        "Vercel"
+      ],
+      "title": "Zoo",
+      "type": "Frontend website project",
+      "url": "https://zoo-five-ecru.vercel.app/"
+    },
+    {
+      "summary": "A travel themed landing page project focused on strong hero presentation, clear calls to action and responsive frontend layout.",
       "technologies": [
         "HTML",
         "CSS",
         "JavaScript",
-        "React",
+        "Responsive Design",
+        "GitHub Pages"
+      ],
+      "title": "Moonway Travels",
+      "type": "Travel landing page project",
+      "url": "https://fredh2o.github.io/moonway-travel/"
+    },
+    {
+      "summary": "Fred's personal portfolio website, built to present his projects, skills and career change story. It includes project filtering, detailed project case studies, animation and an AI chat assistant that answers questions using structured portfolio information.",
+      "technologies": [
         "Next.js",
+        "React",
+        "JavaScript",
         "Tailwind CSS",
         "Framer Motion",
+        "GSAP",
+        "Gemini API",
         "Vercel"
       ],
-      "url": "https://leks-bakehouse.vercel.app/"
+      "title": "FredCodes Portfolio",
+      "type": "Personal portfolio website",
+      "url": "https://fredcodes.com/"
     }
   ],
-  "education": [
-    {
-      "name": "Cenit College",
-      "course": "Web Development",
-      "year": "2023-2024"
-    },
-    {
-      "name": "eCollege",
-      "course": "Responsive Web Design",
-      "year": "2022-2023"
-    },
-    {
-      "name": "St. Joseph's Secondary School",
-      "course": "Leaving Certificate",
-      "year": "2005-2010"
-    }
-  ],
-  "hobbies": [
-    {
-      "name": "Gaming",
-      "description": "Enjoys gaming, including action RPGs and strategy-focused games."
-    },
-    {
-      "name": "Indoor plant care",
-      "description": "Enjoys caring for indoor plants and learning about plant growth."
-    },
-    {
-      "name": "Listening to RnB",
-      "description": "Enjoys listening to RnB music, often while coding or unwinding."
-    }
-  ]
+  "skills": {
+    "core": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "WordPress",
+      "Divi",
+      "Responsive Design",
+      "Git",
+      "GitHub",
+      "Visual Studio Code",
+      "Vercel"
+    ],
+    "currentlyImproving": [
+      "JavaScript fundamentals",
+      "React patterns",
+      "Array methods such as map and filter",
+      "Explaining code and technical decisions clearly",
+      "Building projects with cleaner structure and less repetition"
+    ],
+    "honestLimits": [
+      "Fred has beginner level WordPress PHP exposure from building a custom theme locally and using WordPress template functions to retrieve and display content, but PHP is not one of his strongest languages compared with JavaScript and React.",
+      "Fred has only a small amount of TypeScript exposure and does not present TypeScript as a current skill.",
+      "Fred has only basic Docker exposure from starting and stopping a container during volunteer work and does not present Docker as a skill.",
+      "Fred has not worked professionally with Node.js or cloud platforms such as AWS, GCP or Azure yet, although he is willing to learn."
+    ],
+    "workingKnowledge": [
+      "REST APIs",
+      "JSON data fetching",
+      "Async and await",
+      "Form validation",
+      "Reusable React components",
+      "Framer Motion",
+      "Yoast SEO",
+      "LocalWP",
+      "Accessibility basics",
+      "Keyboard navigation testing",
+      "WordPress PHP template basics",
+      "WordPress theme structure"
+    ]
+  }
 }
