@@ -12,7 +12,6 @@ const FadeInSection = ({ children }: FadeProp) => {
   return (
     <motion.section
       ref={ref}
-      className="pt-16"
       initial={{ opacity: 0 }}
       animate={isInView ? { opacity: 1 } : { opacity: 0 }}
       transition={{ duration: 0.8, ease: "easeInOut" }}
